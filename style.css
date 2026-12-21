@@ -1,70 +1,73 @@
+* {
+    box-sizing: border-box;
+}
+
 body {
-    background-color: #1a1a2e;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background: #f2f2f2;
+    font-family: Arial, sans-serif;
     display: flex;
     justify-content: center;
-    align-items: center;
-    height: 100vh;
-    margin: 0;
-    font-family: Arial, sans-serif;
+    align-items: stretch;
 }
 
 .calculator {
-    background-color: #16213e;
-    padding: 20px;
-    border-radius: 15px;
-    width: 300px;
+    width: 100%;
+    max-width: 450px;
+    min-height: 100vh;
+    background: #ffffff;
+    padding: 25px 18px;
+    display: flex;
+    flex-direction: column;
 }
 
 #display {
     width: 100%;
-    height: 65px;
-    margin-bottom: 15px;
-    font-size: 28px;
-    text-align: right;
-    box-sizing: border-box;
+    height: 150px;
     border: none;
-    border-radius: 8px;
-    padding: 10px;
-    background-color: #eaeaea;
+    background: transparent;
+    text-align: right;
+    font-size: 48px;
+    padding: 15px;
+    color: #222;
+    outline: none;
+    margin-bottom: 20px;
 }
 
 .buttons {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 10px;
+    gap: 12px;
+    flex: 1;
 }
 
 button {
-    height: 60px;
-    font-size: 22px;
     border: none;
-    border-radius: 8px;
+    border-radius: 50%;
+    background: #eeeeee;
+    color: #222;
+    font-size: 25px;
     cursor: pointer;
-    background-color: #e0e0e0;
-    transition: 0.2s;
-}
-
-button:hover {
-    background-color: #bdbdbd;
+    min-height: 65px;
 }
 
 button:active {
-    transform: scale(0.95);
+    background: #d5d5d5;
 }
 
-button:nth-child(4n) {
-    background-color: #ff9500;
+button.operator {
+    background: #e1edff;
+    color: #1769d2;
+}
+
+button.equals {
+    background: #1769d2;
     color: white;
 }
 
-button:nth-child(19) {
-    background-color: #00a86b;
-    color: white;
-}
-
-button:nth-child(1),
-button:nth-child(2),
-button:nth-child(3) {
-    background-color: #ff5252;
-    color: white;
+button.clear {
+    background: #ffe4e4;
+    color: #d32f2f;
 }
